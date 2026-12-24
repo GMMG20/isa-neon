@@ -1,6 +1,6 @@
 // Abre siempre la copia guardada (sirve sin internet) y busca la version nueva por detras:
 // un cambio publicado se ve la siguiente vez que se abre el juego.
-const CACHE = 'isa-neon-29015f4a2c';
+const CACHE = 'isa-neon-720e581ae7';
 const FILES = ['./', 'icono.png', 'app.webmanifest'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
