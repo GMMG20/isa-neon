@@ -1,0 +1,11 @@
+{
+  "name": "Isa: Álbum Neón",
+  "short_name": "Isa Neón",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0620",
+  "theme_color": "#0b0620",
+  "icons": [{ "src": "icono.png", "sizes": "180x180", "type": "image/png" }]
+}
